@@ -8,7 +8,7 @@
 
 ## Начало работы
 ```bash
-cd <project_directory"
+cd <project_directory>
 chmod +x run.sh
 ```
 
